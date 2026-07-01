@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Events Assignment</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!--Q1 -->
+
+<h2>Question 1</h2>
+
+<a href="#" onclick="showAlert()">Click Me</a>
+
+<hr>
+
+<!--Q2 -->
+
+<h2>Mobile Phone Lookup</h2>
+
+<div class="phones">
+
+<div>
+<img src="images/mobile1.jpg" onclick="buyPhone('iPhone')" alt="">
+<p>iPhone</p>
+</div>
+
+<div>
+<img src="images/mobile2.jpg" onclick="buyPhone('iphone13')" alt="">
+<p>iphone13</p>
+</div>
+
+<div>
+<img src="images/mobile3.jpg" onclick="buyPhone('iphone17 pro')" alt="">
+<p>iphone17 pro</p>
+</div>
+
+<div>
+<img src="images/mobile4.jpg" onclick="buyPhone('iphone x')" alt="">
+<p>iphone x</p>
+</div>
+
+</div>
+
+<hr>
+
+<!--Q3 -->
+
+<h2>Student Record</h2>
+
+<table id="studentTable">
+
+<tr>
+<th>Index</th>
+<th>Name</th>
+<th>Class</th>
+<th>Action</th>
+</tr>
+
+<tr>
+<td>0</td>
+<td>Jhone</td>
+<td>10</td>
+<td><button onclick="deleteRow(this)">Delete</button></td>
+</tr>
+
+<tr>
+<td>1</td>
+<td>Doe</td>
+<td>9</td>
+<td><button onclick="deleteRow(this)">Delete</button></td>
+</tr>
+
+<tr>
+<td>2</td>
+<td>Mark</td>
+<td>10</td>
+<td><button onclick="deleteRow(this)">Delete</button></td>
+</tr>
+
+<tr>
+<td>3</td>
+<td>James</td>
+<td>8</td>
+<td><button onclick="deleteRow(this)">Delete</button></td>
+</tr>
+
+</table>
+
+<hr>
+
+<!--Q4-->
+
+<h2>Mouse Over Image</h2>
+
+<img id="changeImage"
+src="images/mobile5.jpg"
+onmouseover="changePic()"
+onmouseout="backPic()"
+width="250">
+
+<hr>
+
+<!-- Q5 -->
+
+<h2>Counter</h2>
+
+<h1 id="count">0</h1>
+
+<button onclick="increase()">Increase</button>
+
+<button onclick="decrease()">Decrease</button>
+
+<script src="app.js"></script>
+
+</body>
+</html>
